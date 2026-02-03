@@ -6,14 +6,14 @@
 
 **A modern Web3 crowdfunding platform built on Ethereum blockchain**
 
-[![Live Demo](https://img.shields.io/badge/demo-live-success)](https://genesis-45443.web.app/)
+[![Live Demo](https://img.shields.io/badge/demo-live-success)](https://genesis-production-4f5c.up.railway.app)
 [![Solidity](https://img.shields.io/badge/Solidity-^0.8.7-363636?logo=solidity)](https://soliditylang.org/)
 [![React](https://img.shields.io/badge/React-17.0.2-61DAFB?logo=react)](https://reactjs.org/)
 [![Hardhat](https://img.shields.io/badge/Hardhat-2.10.1-FFF100)](https://hardhat.org/)
-[![Vercel](https://img.shields.io/badge/Deploy-Vercel-000000?logo=vercel)](https://vercel.com)
+[![Railway](https://img.shields.io/badge/Deploy-Railway-0B0D0E?logo=railway)](https://railway.app)
 [![License](https://img.shields.io/badge/license-MIT-blue.svg)](LICENSE)
 
-[Live Demo](https://genesis-45443.web.app/) · [Report Bug](https://github.com/Daltonic/genesis/issues) · [Request Feature](https://github.com/Daltonic/genesis/issues)
+[Live Demo](https://genesis-production-4f5c.up.railway.app) · [Report Bug](https://github.com/Daltonic/genesis/issues) · [Request Feature](https://github.com/Daltonic/genesis/issues)
 
 </div>
 
@@ -30,7 +30,7 @@
   - [Installation](#installation)
   - [Configuration](#configuration)
   - [Deployment](#deployment)
-- [Deploying to Vercel](#-deploying-to-vercel)
+- [Deploying to Railway](#-deploying-to-railway)
 - [Usage](#-usage)
 - [Smart Contract](#-smart-contract)
 - [Project Structure](#-project-structure)
@@ -234,23 +234,23 @@ Before you begin, ensure you have the following installed:
 
 6. **Deploy to Hosting Platform**
    
-   **Option A: Vercel (Recommended)**
+   **Option A: Railway (Recommended)**
    ```bash
-   # Install Vercel CLI globally
-   npm i -g vercel
+   # Install Railway CLI globally
+   npm i -g @railway/cli
    
-   # Deploy to Vercel
-   vercel
+   # Login to Railway
+   railway login
    
-   # For production deployment
-   vercel --prod
+   # Initialize and deploy
+   railway up
    ```
    
-   Or use the [Vercel Dashboard](https://vercel.com/new):
-   - Import your GitHub repository
-   - Vercel will auto-detect the framework
-   - Add environment variables in project settings
-   - Deploy!
+   Or use the [Railway Dashboard](https://railway.app/new):
+   - Click "Deploy from GitHub repo"
+   - Select your repository
+   - Add environment variables
+   - Deploy automatically!
    
    **Option B: Firebase**
    ```bash
